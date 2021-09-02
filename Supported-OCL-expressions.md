@@ -35,5 +35,4 @@ This page describes the subset of the OCL that we currently support.
 |`isUnique`  |  *source-expr* -> `isUnique()`|
 |`flatten`[<sup>1</sup>]  |  *source-expr* -> `flatten()`|
 
-###### [<sup>1</sup>] For the time being, this can operate *ONLY* after the `collect` operation
-[<sup>1</sup>]:#-For
+[<sup>1</sup>] For the time being, this can operate *ONLY* after the `collect` operation
